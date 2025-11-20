@@ -1,1 +1,1 @@
-# EduPortal
+# EduPortal — Updated introduction by Alice
